@@ -15,4 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Estou trabalhando de forma árdua para colocar conteúdo aqui. Favor, não se desespere!
+You can check my skills within the following repositories:
+* github.com/kevyngustavo/boxdataset
